@@ -1,0 +1,4 @@
+google-cloud-tasks==2.10.2
+functions-framework==3.2.0
+pre-commit==2.20.0
+google-cloud-functions==1.11.0
