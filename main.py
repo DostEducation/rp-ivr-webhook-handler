@@ -8,6 +8,8 @@ import json
 @functions_framework.http
 def handle(req):
     try:
+        # Added temporarily as we are planning to remove this service in future.
+        return "Success"
         payload = json.dumps(req.get_json())
 
         client = tasks_v2.CloudTasksClient()
